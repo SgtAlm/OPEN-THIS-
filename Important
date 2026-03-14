@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Loading...</title>
+
+<style>
+body {
+  margin: 0;
+  background: black;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+
+#message {
+  font-size: 80px;
+  display: none;
+}
+
+#loading {
+  font-size: 40px;
+}
+</style>
+
+<script>
+setTimeout(function() {
+  document.getElementById("loading").style.display = "none";
+  document.getElementById("message").style.display = "block";
+}, 3000);
+</script>
+
+</head>
+
+<body>
+
+<div id="loading">
+Loading something important...
+</div>
+
+<div id="message">
+fuck you
+</div>
+
+</body>
+</html>
